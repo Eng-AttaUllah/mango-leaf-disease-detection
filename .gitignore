@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dataset / large files (host on Hugging Face Spaces or use Git LFS)
+MangoLeafBD.zip
+MangoLeafBD Dataset/
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# OS
+.DS_Store
